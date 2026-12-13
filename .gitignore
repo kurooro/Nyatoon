@@ -1,0 +1,8 @@
+# Flutter and Dart generated state
+app/.dart_tool/
+app/build/
+app/.flutter-plugins-dependencies
+app/android/build/
+
+# Local build artifacts
+builds/
